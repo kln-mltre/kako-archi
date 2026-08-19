@@ -2,13 +2,13 @@
 
 Cette feuille de route définit la séquence de développement de l'application. Chaque agent IA doit se voir assigner un ou plusieurs jalons spécifiques. Une fois un jalon terminé, l'agent doit mettre à jour `03_CURRENT_STATE.md` en conséquence.
 
-## Jalon 1 : Fondation du Projet (En cours)
+## Jalon 1 : Fondation du Projet (Terminé)
 - [x] Initialisation du repository et de l'architecture Next.js (TypeScript, App Router, sans Tailwind).
 - [x] Création du dossier `/agent_docs` et définition des règles.
-- [ ] Nettoyage des composants par défaut de Next.js (`page.tsx`, `globals.css`).
-- [ ] Mise en place du fichier de tokens CSS global (`design-tokens.css`).
+- [x] Nettoyage des composants par défaut de Next.js (`page.tsx`, `globals.css`).
+- [x] Mise en place du fichier de tokens CSS global (`design-tokens.css`).
 
-## Jalon 2 : Design System et Layout Principal (À Faire)
+## Jalon 2 : Design System et Layout Principal (Terminé)
 - **Objectif** : Implémenter le socle UI (inspiré d'Apple/Stripe).
 - **Livrables** :
   - Palette de couleurs, typographie (Inter/Roboto), et échelles d'espacement.
